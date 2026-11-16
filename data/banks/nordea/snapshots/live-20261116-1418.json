@@ -1,0 +1,137 @@
+{
+ "bank": "nordea",
+ "source": "live",
+ "capture": null,
+ "obs_date": "2026-11-12",
+ "pub_date": "2026-11-12",
+ "recalc_date": null,
+ "targets": [
+  "2027-02-12",
+  "2027-06-30",
+  "2027-12-31",
+  "2028-12-31"
+ ],
+ "rows": {
+  "fast30": {
+   "name": "Obligationslån 4 pct. – effektiv rente",
+   "aktuelt": 4.4,
+   "forecasts": [
+    4.55,
+    4.6,
+    4.53,
+    4.43
+   ]
+  },
+  "f1": {
+   "name": "Rentetilpasningslån F1 2",
+   "aktuelt": 3.12,
+   "forecasts": [
+    3.18,
+    3.3,
+    3.22,
+    2.75
+   ]
+  },
+  "f3": {
+   "name": "Rentetilpasningslån F3 2",
+   "aktuelt": 3.22,
+   "forecasts": [
+    3.3,
+    3.26,
+    3.08,
+    2.78
+   ]
+  },
+  "f5": {
+   "name": "Rentetilpasningslån F5 2",
+   "aktuelt": 3.31,
+   "forecasts": [
+    3.49,
+    3.49,
+    3.34,
+    3.13
+   ]
+  },
+  "cita6": {
+   "name": "Kort Rente Lån - CITA6 3",
+   "aktuelt": 2.33,
+   "forecasts": [
+    2.41,
+    2.66,
+    2.66,
+    2.11
+   ]
+  },
+  "cibor3": {
+   "name": "Nordea Bolig Puls - CIBOR3 4",
+   "aktuelt": 2.62,
+   "forecasts": [
+    2.7,
+    2.95,
+    2.95,
+    2.4
+   ]
+  },
+  "cibor6": {
+   "name": "Erhverv - CIBOR6 4",
+   "aktuelt": 2.95,
+   "forecasts": [
+    3.03,
+    3.28,
+    3.28,
+    2.73
+   ]
+  }
+ },
+ "raw_rows": {
+  "Obligationslån 4 pct. – effektiv rente": [
+   4.4,
+   4.55,
+   4.6,
+   4.53,
+   4.43
+  ],
+  "Rentetilpasningslån F1 2": [
+   3.12,
+   3.18,
+   3.3,
+   3.22,
+   2.75
+  ],
+  "Rentetilpasningslån F3 2": [
+   3.22,
+   3.3,
+   3.26,
+   3.08,
+   2.78
+  ],
+  "Rentetilpasningslån F5 2": [
+   3.31,
+   3.49,
+   3.49,
+   3.34,
+   3.13
+  ],
+  "Kort Rente Lån - CITA6 3": [
+   2.33,
+   2.41,
+   2.66,
+   2.66,
+   2.11
+  ],
+  "Nordea Bolig Puls - CIBOR3 4": [
+   2.62,
+   2.7,
+   2.95,
+   2.95,
+   2.4
+  ],
+  "Erhverv - CIBOR6 4": [
+   2.95,
+   3.03,
+   3.28,
+   3.28,
+   2.73
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "bank": "sparkron",
+ "source": "live",
+ "capture": null,
+ "obs_date": "2026-11-16",
+ "pub_date": "2026-11-11",
+ "recalc_date": null,
+ "targets": [
+  "2027-05-11",
+  "2027-11-11"
+ ],
+ "rows": {
+  "cita3": {
+   "name": "Cita3",
+   "aktuelt": 2.2,
+   "forecasts": [
+    2.3,
+    2.0
+   ]
+  },
+  "fkort": {
+   "name": "F-kort",
+   "aktuelt": 2.4,
+   "forecasts": [
+    2.3,
+    2.0
+   ]
+  },
+  "f1": {
+   "name": "F1",
+   "aktuelt": 3.2,
+   "forecasts": [
+    3.0,
+    2.4
+   ]
+  },
+  "f3": {
+   "name": "F3",
+   "aktuelt": 3.2,
+   "forecasts": [
+    3.1,
+    2.5
+   ]
+  },
+  "f5": {
+   "name": "F5",
+   "aktuelt": 3.3,
+   "forecasts": [
+    3.2,
+    2.5
+   ]
+  },
+  "fast30": {
+   "name": "Fast 30-årig",
+   "aktuelt": 4.4,
+   "forecasts": [
+    4.3,
+    3.9
+   ]
+  }
+ },
+ "raw_rows": {
+  "Cita3": [
+   2.2,
+   2.3,
+   2.0
+  ],
+  "F-kort": [
+   2.4,
+   2.3,
+   2.0
+  ],
+  "F1": [
+   3.2,
+   3.0,
+   2.4
+  ],
+  "F3": [
+   3.2,
+   3.1,
+   2.5
+  ],
+  "F5": [
+   3.3,
+   3.2,
+   2.5
+  ],
+  "Fast 30-årig": [
+   4.4,
+   4.3,
+   3.9
+  ]
+ }
+}
