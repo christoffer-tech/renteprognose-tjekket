@@ -1,0 +1,154 @@
+{
+ "bank": "nykredit",
+ "source": "live",
+ "capture": null,
+ "obs_date": "2026-11-30",
+ "pub_date": "2026-11-30",
+ "recalc_date": null,
+ "targets": [
+  "2027-03-30",
+  "2027-06-30",
+  "2027-09-30",
+  "2027-12-30"
+ ],
+ "rows": {
+  "cita3": {
+   "name": "CITA3 (indgår i rente på prioritetslån)",
+   "aktuelt": 2.3,
+   "forecasts": [
+    2.4,
+    2.4,
+    2.3,
+    2.0
+   ]
+  },
+  "cita6": {
+   "name": "CITA6 (indgår i rente på F-kort)",
+   "aktuelt": 2.4,
+   "forecasts": [
+    2.4,
+    2.4,
+    2.3,
+    1.9
+   ]
+  },
+  "fkort": {
+   "name": "F-kort (CITA6 og rentetillæg på 0,55%)",
+   "aktuelt": 2.5,
+   "forecasts": [
+    2.9,
+    2.9,
+    2.9,
+    2.4
+   ]
+  },
+  "f1": {
+   "name": "F1",
+   "aktuelt": 3.2,
+   "forecasts": [
+    3.3,
+    2.9,
+    2.8,
+    2.7
+   ]
+  },
+  "f3": {
+   "name": "F3",
+   "aktuelt": 3.2,
+   "forecasts": [
+    3.2,
+    3.1,
+    3.0,
+    2.8
+   ]
+  },
+  "f5": {
+   "name": "F5",
+   "aktuelt": 3.3,
+   "forecasts": [
+    3.3,
+    3.3,
+    3.2,
+    3.0
+   ]
+  },
+  "fast20": {
+   "name": "Fast rente 20 år (4%-lån)",
+   "aktuelt": 4.3,
+   "forecasts": [
+    4.3,
+    4.3,
+    4.2,
+    4.1
+   ]
+  },
+  "fast30": {
+   "name": "Fast rente 30 år (4%-lån)",
+   "aktuelt": 4.5,
+   "forecasts": [
+    4.5,
+    4.4,
+    4.4,
+    4.3
+   ]
+  }
+ },
+ "raw_rows": {
+  "CITA3 (indgår i rente på prioritetslån)": [
+   2.3,
+   2.4,
+   2.4,
+   2.3,
+   2.0
+  ],
+  "CITA6 (indgår i rente på F-kort)": [
+   2.4,
+   2.4,
+   2.4,
+   2.3,
+   1.9
+  ],
+  "F-kort (CITA6 og rentetillæg på 0,55%)": [
+   2.5,
+   2.9,
+   2.9,
+   2.9,
+   2.4
+  ],
+  "F1": [
+   3.2,
+   3.3,
+   2.9,
+   2.8,
+   2.7
+  ],
+  "F3": [
+   3.2,
+   3.2,
+   3.1,
+   3.0,
+   2.8
+  ],
+  "F5": [
+   3.3,
+   3.3,
+   3.3,
+   3.2,
+   3.0
+  ],
+  "Fast rente 20 år (4%-lån)": [
+   4.3,
+   4.3,
+   4.3,
+   4.2,
+   4.1
+  ],
+  "Fast rente 30 år (4%-lån)": [
+   4.5,
+   4.5,
+   4.4,
+   4.4,
+   4.3
+  ]
+ }
+}
