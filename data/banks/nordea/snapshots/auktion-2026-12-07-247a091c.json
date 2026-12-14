@@ -1,0 +1,58 @@
+{
+ "bank": "nordea",
+ "source": "live-auktion",
+ "capture": null,
+ "obs_date": "2026-12-07",
+ "pub_date": "2026-12-07",
+ "recalc_date": null,
+ "targets": [
+  "2027-04-01"
+ ],
+ "rows": {
+  "f1": {
+   "name": "Rentetilpasningslån F1",
+   "aktuelt": null,
+   "forecasts": [
+    3.4
+   ],
+   "targets": [
+    "2027-04-01"
+   ]
+  },
+  "f3": {
+   "name": "Rentetilpasningslån F3",
+   "aktuelt": null,
+   "forecasts": [
+    3.5
+   ],
+   "targets": [
+    "2027-04-01"
+   ]
+  },
+  "f5": {
+   "name": "Rentetilpasningslån F5",
+   "aktuelt": null,
+   "forecasts": [
+    3.6
+   ],
+   "targets": [
+    "2027-04-01"
+   ]
+  }
+ },
+ "raw_rows": {
+  "Rentetilpasningslån F1": [
+   null,
+   3.4
+  ],
+  "Rentetilpasningslån F3": [
+   null,
+   3.5
+  ],
+  "Rentetilpasningslån F5": [
+   null,
+   3.6
+  ]
+ },
+ "article_url": "https://www.nordea.com/da/nyhed/forventninger-til-f1-f3-og-f5-renten-1.-april-2027"
+}
